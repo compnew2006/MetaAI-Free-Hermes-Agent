@@ -4,10 +4,10 @@
   </a>
 </p>
 
-<h1 align="center">🤖 MetaAI Free — Run Meta's Muse Spark LLM via Hermes Agent</h1>
+<h1 align="center">🤖 MetaAI — Run Meta's Muse Spark LLM via Hermes Agent</h1>
 
 <p align="center">
-  <b>No API Keys · No Limits · No Cost</b><br>
+  <b>No API Key Needed · Self-Hosted</b><br>
   <a href="https://github.com/nousresearch/hermes-agent">Hermes Agent</a> + <a href="https://meta.ai">Meta AI (Muse Spark)</a> + <a href="https://go.dev">Go API</a> + <a href="https://react.dev">React 19 Frontend</a>
 </p>
 
